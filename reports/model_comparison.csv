@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-score,TP,FP,FN,TN,Training time (s),"Prediction time per 1,000 msgs (ms)","CV F1 (train, mean)","CV F1 (train, std)",Chosen setting
+Multinomial Naive Bayes,0.9836,0.9385,0.9313,0.9349,122,8,9,896,0.1182,22.3377,0.942,0.0283,alpha=0.05
+Logistic Regression,0.9903,0.9919,0.9313,0.9606,122,1,9,903,0.1257,22.8444,0.9385,0.0246,C=100
+Linear SVM,0.9903,0.9919,0.9313,0.9606,122,1,9,903,0.1331,22.6298,0.9459,0.0216,C=1

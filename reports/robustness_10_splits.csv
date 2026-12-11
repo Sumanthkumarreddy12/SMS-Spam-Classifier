@@ -1,0 +1,4 @@
+Model,Accuracy mean,Accuracy std,Precision mean,Precision std,Recall mean,Recall std,F1-score mean,F1-score std
+Multinomial Naive Bayes,0.9856,0.0043,0.9605,0.0174,0.9244,0.0248,0.942,0.0176
+Logistic Regression,0.9865,0.0034,0.9698,0.0173,0.9221,0.0221,0.9452,0.0141
+Linear SVM,0.9867,0.0026,0.9699,0.0161,0.9237,0.019,0.946,0.0106

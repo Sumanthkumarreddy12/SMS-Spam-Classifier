@@ -1,0 +1,13 @@
+﻿Test case,Category,Input,Expected,Multinomial Naive Bayes,Logistic Regression,Linear SVM,Status,Note
+TC01,Normal personal message,"Hey, are you coming to college tomorrow?",Ham,Ham,Ham,Ham,Pass,
+TC02,Promotional message,Get 50% OFF on all shoes this weekend only! Visit our store today. Reply STOP to opt out.,Spam,Spam,Spam,Spam,Pass,
+TC03,Prize-winning message,Congratulations! You have won a free prize. Claim now.,Spam,Spam,Spam,Spam,Pass,
+TC04,Banking message (fraud),URGENT: Your bank account has been suspended. Call 08001234567 now to verify your details.,Spam,Spam,Spam,Spam,Pass,
+TC05,Banking message (genuine alert),Your account XX1234 has been credited with Rs 25000 on 05-Dec. Available balance Rs 31250.,Ham,Spam,Spam,Spam,Fail,
+TC06,Suspicious link message,Your parcel is on hold. Pay the delivery fee at http://bit.ly/pkg-help to release it to...,Spam,Ham,Ham,Spam,Partial (1/3),
+TC07,Short message,ok,Ham,Ham,Ham,Ham,Pass,
+TC08,Long message,"Hi Amma, I reached the hostel safely. The train was late by two hours because of the fo...",Ham,Ham,Ham,Ham,Pass,
+TC09,Empty input,   ,Handled,-,-,-,Pass,Input rejected with message: The message is empty. Please type an SMS to check.
+TC10,Special characters only,@@@ ### !!! %%% ***,Handled,Ham,Ham,Ham,Pass,No known words: app shows a 'cannot judge reliably' warning
+TC11,Unusual text (SMS slang),hlo bro wru? cm 2 mrkt 2day 4 shoppin,Ham,Spam,Ham,Ham,Partial (2/3),
+TC12,Unusual text (emojis only),😀😀👍🎉,Handled,Ham,Ham,Ham,Pass,No known words: app shows a 'cannot judge reliably' warning

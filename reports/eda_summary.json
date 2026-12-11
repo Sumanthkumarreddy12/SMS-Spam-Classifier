@@ -1,0 +1,102 @@
+{
+  "file": "SMSSpamCollection",
+  "format": "Original UCI tab-separated text file",
+  "unreadable_lines": 0,
+  "rows_raw": 5574,
+  "missing_messages": 0,
+  "empty_messages": 0,
+  "duplicate_rows_removed": 403,
+  "duplicate_spam_removed": 94,
+  "duplicate_ham_removed": 309,
+  "rows_clean": 5171,
+  "columns": [
+    "label",
+    "message"
+  ],
+  "raw_ham": 4827,
+  "raw_spam": 747,
+  "raw_spam_pct": 13.4,
+  "ham": 4518,
+  "spam": 653,
+  "ham_pct": 87.37,
+  "spam_pct": 12.63,
+  "length_chars": {
+    "ham": {
+      "mean": 70.9,
+      "median": 53.0,
+      "min": 2.0,
+      "max": 910.0
+    },
+    "spam": {
+      "mean": 137.7,
+      "median": 148.0,
+      "min": 13.0,
+      "max": 223.0
+    }
+  },
+  "length_words": {
+    "ham": {
+      "mean": 14.2,
+      "median": 11.0,
+      "min": 1.0,
+      "max": 171.0
+    },
+    "spam": {
+      "mean": 23.7,
+      "median": 25.0,
+      "min": 2.0,
+      "max": 35.0
+    }
+  },
+  "top_spam_words": [
+    "call",
+    "free",
+    "now",
+    "txt",
+    "ur",
+    "stop",
+    "mobile",
+    "text",
+    "claim",
+    "reply"
+  ],
+  "top_ham_words": [
+    "get",
+    "just",
+    "now",
+    "ok",
+    "got",
+    "know",
+    "like",
+    "good",
+    "come",
+    "ur"
+  ],
+  "spam_clues": [
+    {
+      "clue": "Contains a number",
+      "ham_pct": 15.8,
+      "spam_pct": 88.4
+    },
+    {
+      "clue": "Contains a phone number (5+ digits)",
+      "ham_pct": 0.1,
+      "spam_pct": 73.0
+    },
+    {
+      "clue": "Contains a money symbol",
+      "ham_pct": 0.5,
+      "spam_pct": 33.2
+    },
+    {
+      "clue": "Contains a web link",
+      "ham_pct": 0.2,
+      "spam_pct": 18.2
+    },
+    {
+      "clue": "Contains an e-mail address",
+      "ham_pct": 0.0,
+      "spam_pct": 0.2
+    }
+  ]
+}

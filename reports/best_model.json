@@ -1,0 +1,16 @@
+{
+  "best_model": "Linear SVM",
+  "selection_rule": "Highest F1-score on the test set; if tied, higher precision; if still tied, higher mean F1 over 10 random splits.",
+  "reason": "identical test results to Logistic Regression (F1 0.9606, precision 0.9919); tie broken by higher mean F1 over 10 random splits (0.9460 vs 0.9452)",
+  "test_messages": 1035,
+  "test_spam": 131,
+  "train_messages": 4136,
+  "winners_per_metric": {
+    "Accuracy": "Logistic Regression = Linear SVM",
+    "Precision": "Logistic Regression = Linear SVM",
+    "Recall": "Multinomial Naive Bayes = Logistic Regression = Linear SVM",
+    "F1-score": "Logistic Regression = Linear SVM",
+    "Fastest training": "Multinomial Naive Bayes",
+    "Fastest prediction": "Multinomial Naive Bayes"
+  }
+}

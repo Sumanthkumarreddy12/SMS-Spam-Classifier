@@ -1,0 +1,6 @@
+clue,ham_pct,spam_pct
+Contains a number,15.8,88.4
+Contains a phone number (5+ digits),0.1,73.0
+Contains a money symbol,0.5,33.2
+Contains a web link,0.2,18.2
+Contains an e-mail address,0.0,0.2

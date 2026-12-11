@@ -1,0 +1,43 @@
+{
+  "dataset": {
+    "file": "SMSSpamCollection",
+    "format": "Original UCI tab-separated text file",
+    "unreadable_lines": 0,
+    "rows_raw": 5574,
+    "missing_messages": 0,
+    "empty_messages": 0,
+    "duplicate_rows_removed": 403,
+    "duplicate_spam_removed": 94,
+    "duplicate_ham_removed": 309,
+    "rows_clean": 5171
+  },
+  "models": {
+    "Multinomial Naive Bayes": {
+      "best_params": {
+        "alpha": 0.05
+      },
+      "cv_f1_mean": 0.942,
+      "cv_f1_std": 0.0283,
+      "train_time_s": 0.1182,
+      "vocabulary_size": 5760
+    },
+    "Logistic Regression": {
+      "best_params": {
+        "C": 100
+      },
+      "cv_f1_mean": 0.9385,
+      "cv_f1_std": 0.0246,
+      "train_time_s": 0.1257,
+      "vocabulary_size": 5760
+    },
+    "Linear SVM": {
+      "best_params": {
+        "C": 1
+      },
+      "cv_f1_mean": 0.9459,
+      "cv_f1_std": 0.0216,
+      "train_time_s": 0.1331,
+      "vocabulary_size": 5760
+    }
+  }
+}
